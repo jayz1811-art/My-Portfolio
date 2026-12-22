@@ -47,6 +47,7 @@ The initial risk assessment rated the organisation's risk at 8/10 (High).
 <a href="https://jayz1811-art.github.io/My-Portfolio/projects/security-audit/Security-Audit-Checklist.pdf" target="_blank" rel="noopener noreferrer">
     View the completed Controls and Compliance Checklist (PDF)
 </a>
+
 ## Skills Demonstrated
 - Internal security auditing
 - Cybersecurity governance, risk and compliance (GRC)
